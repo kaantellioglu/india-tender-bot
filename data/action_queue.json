@@ -842,8 +842,8 @@
     "signals": [
       "browser_rendered"
     ],
-    "count": 156,
-    "last_seen": "2026-12-01 23:16 UTC",
+    "count": 157,
+    "last_seen": "2026-12-03 04:25 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -868,8 +868,8 @@
       "credential_area",
       "registration_area"
     ],
-    "count": 155,
-    "last_seen": "2026-12-01 23:16 UTC",
+    "count": 156,
+    "last_seen": "2026-12-03 04:25 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -920,8 +920,8 @@
       "protected_source",
       "registration_area"
     ],
-    "count": 155,
-    "last_seen": "2026-12-01 23:16 UTC",
+    "count": 156,
+    "last_seen": "2026-12-03 04:26 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -946,8 +946,8 @@
       "credential_area",
       "registration_area"
     ],
-    "count": 156,
-    "last_seen": "2026-12-01 23:16 UTC",
+    "count": 157,
+    "last_seen": "2026-12-03 04:26 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -974,8 +974,8 @@
       "protected_source",
       "registration_area"
     ],
-    "count": 156,
-    "last_seen": "2026-12-01 23:16 UTC",
+    "count": 157,
+    "last_seen": "2026-12-03 04:26 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -1100,8 +1100,8 @@
       "credential_area",
       "protected_source"
     ],
-    "count": 154,
-    "last_seen": "2026-12-01 23:17 UTC",
+    "count": 155,
+    "last_seen": "2026-12-03 04:26 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -1126,8 +1126,8 @@
       "credential_area",
       "registration_area"
     ],
-    "count": 139,
-    "last_seen": "2026-12-01 23:17 UTC",
+    "count": 140,
+    "last_seen": "2026-12-03 04:26 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -1152,8 +1152,8 @@
       "credential_area",
       "protected_source"
     ],
-    "count": 147,
-    "last_seen": "2026-12-01 23:17 UTC",
+    "count": 148,
+    "last_seen": "2026-12-03 04:26 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -1178,8 +1178,8 @@
       "credential_area",
       "protected_source"
     ],
-    "count": 147,
-    "last_seen": "2026-12-01 23:18 UTC",
+    "count": 148,
+    "last_seen": "2026-12-03 04:27 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -1226,8 +1226,8 @@
     "signals": [
       "protected_source"
     ],
-    "count": 156,
-    "last_seen": "2026-12-01 23:18 UTC",
+    "count": 157,
+    "last_seen": "2026-12-03 04:27 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -1250,8 +1250,8 @@
     "signals": [
       "protected_source"
     ],
-    "count": 144,
-    "last_seen": "2026-12-01 23:18 UTC",
+    "count": 145,
+    "last_seen": "2026-12-03 04:28 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -1276,8 +1276,8 @@
       "credential_area",
       "protected_source"
     ],
-    "count": 155,
-    "last_seen": "2026-12-01 23:19 UTC",
+    "count": 156,
+    "last_seen": "2026-12-03 04:28 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -1328,8 +1328,8 @@
     "signals": [
       "registration_area"
     ],
-    "count": 155,
-    "last_seen": "2026-12-01 23:19 UTC",
+    "count": 156,
+    "last_seen": "2026-12-03 04:28 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -1376,8 +1376,8 @@
     "signals": [
       "browser_rendered"
     ],
-    "count": 151,
-    "last_seen": "2026-12-01 23:17 UTC",
+    "count": 152,
+    "last_seen": "2026-12-03 04:27 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -1448,8 +1448,8 @@
     "signals": [
       "registration_area"
     ],
-    "count": 48,
-    "last_seen": "2026-11-30 16:23 UTC",
+    "count": 49,
+    "last_seen": "2026-12-03 04:28 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -1472,8 +1472,8 @@
     "signals": [
       "registration_area"
     ],
-    "count": 13,
-    "last_seen": "2026-12-01 23:17 UTC",
+    "count": 14,
+    "last_seen": "2026-12-03 04:26 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -1496,8 +1496,32 @@
     "signals": [
       "registration_area"
     ],
-    "count": 14,
-    "last_seen": "2026-12-01 23:17 UTC",
+    "count": 15,
+    "last_seen": "2026-12-03 04:26 UTC",
+    "scope": "market_intelligence_only",
+    "excluded_scope": "no_procurement_transaction_automation"
+  },
+  {
+    "timestamp": "2026-12-03 04:27 UTC",
+    "portal": "Vadodara Gas Limited",
+    "portal_id": "vadodara_gas_limited",
+    "url": "https://www.vgl.co.in/tenders/",
+    "action_type": "protected_source_review",
+    "required_items": [
+      "protected source / human verification"
+    ],
+    "data_access": "protected_source_review",
+    "automation_possible": "manual_source_review_only",
+    "next_action": "Protected source element detected. Use public pages/archives only; do not automate protected interactions.",
+    "next_technical_action": "Do not automate protected source interactions; use public pages and result archives only",
+    "next_business_action": "Human source review only for protected pages",
+    "confidence": "High",
+    "status": "open",
+    "signals": [
+      "protected_source"
+    ],
+    "count": 1,
+    "last_seen": "2026-12-03 04:27 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   }
