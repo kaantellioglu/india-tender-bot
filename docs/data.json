@@ -1,4 +1,16 @@
 {
-  "scanned_at": "2026-12-03T04:40:32+00:00",
-  "results": []
+  "scanned_at": "2026-12-04T05:54:10+00:00",
+  "results": [
+    {
+      "id": "T-1867",
+      "change": "updated",
+      "buyer": "Vadodara Gas Limited",
+      "reference": "Tender No.: VGL/CO/C",
+      "date": "07/06/2024",
+      "status": "Awarded",
+      "equipment": "Gas-related / review",
+      "description": "Procurement of 50,000\n                Nos. of Domestic Meter on ARC basis for a Period of 01 Year vide Tender No.:\n                VGL/CO/C&P-PNG/BD202405P145 Dated 07/06/2024 and Tender ID: 72549",
+      "source": "https://www.vgl.co.in/wp-content/uploads/2025/pdf/NIT-Domestic-Meter-49.pdf"
+    }
+  ]
 }
