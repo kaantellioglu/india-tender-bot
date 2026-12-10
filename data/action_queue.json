@@ -842,8 +842,8 @@
     "signals": [
       "browser_rendered"
     ],
-    "count": 163,
-    "last_seen": "2026-12-09 18:32 UTC",
+    "count": 164,
+    "last_seen": "2026-12-10 20:23 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -868,8 +868,8 @@
       "credential_area",
       "registration_area"
     ],
-    "count": 162,
-    "last_seen": "2026-12-09 18:33 UTC",
+    "count": 163,
+    "last_seen": "2026-12-10 20:23 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -920,8 +920,8 @@
       "protected_source",
       "registration_area"
     ],
-    "count": 162,
-    "last_seen": "2026-12-09 18:33 UTC",
+    "count": 163,
+    "last_seen": "2026-12-10 20:23 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -946,8 +946,8 @@
       "credential_area",
       "registration_area"
     ],
-    "count": 163,
-    "last_seen": "2026-12-09 18:33 UTC",
+    "count": 164,
+    "last_seen": "2026-12-10 20:23 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -974,8 +974,8 @@
       "protected_source",
       "registration_area"
     ],
-    "count": 163,
-    "last_seen": "2026-12-09 18:33 UTC",
+    "count": 164,
+    "last_seen": "2026-12-10 20:23 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -1100,8 +1100,8 @@
       "credential_area",
       "protected_source"
     ],
-    "count": 161,
-    "last_seen": "2026-12-09 18:33 UTC",
+    "count": 162,
+    "last_seen": "2026-12-10 20:23 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -1126,8 +1126,8 @@
       "credential_area",
       "registration_area"
     ],
-    "count": 146,
-    "last_seen": "2026-12-09 18:33 UTC",
+    "count": 147,
+    "last_seen": "2026-12-10 20:23 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -1152,8 +1152,8 @@
       "credential_area",
       "protected_source"
     ],
-    "count": 152,
-    "last_seen": "2026-12-09 18:33 UTC",
+    "count": 153,
+    "last_seen": "2026-12-10 20:24 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -1178,8 +1178,8 @@
       "credential_area",
       "protected_source"
     ],
-    "count": 153,
-    "last_seen": "2026-12-09 18:34 UTC",
+    "count": 154,
+    "last_seen": "2026-12-10 20:24 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -1202,8 +1202,8 @@
     "signals": [
       "registration_area"
     ],
-    "count": 150,
-    "last_seen": "2026-12-09 18:34 UTC",
+    "count": 151,
+    "last_seen": "2026-12-10 20:25 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -1226,8 +1226,8 @@
     "signals": [
       "protected_source"
     ],
-    "count": 163,
-    "last_seen": "2026-12-09 18:35 UTC",
+    "count": 164,
+    "last_seen": "2026-12-10 20:25 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -1250,8 +1250,8 @@
     "signals": [
       "protected_source"
     ],
-    "count": 151,
-    "last_seen": "2026-12-09 18:35 UTC",
+    "count": 152,
+    "last_seen": "2026-12-10 20:25 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -1276,8 +1276,8 @@
       "credential_area",
       "protected_source"
     ],
-    "count": 162,
-    "last_seen": "2026-12-09 18:35 UTC",
+    "count": 163,
+    "last_seen": "2026-12-10 20:25 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -1328,8 +1328,8 @@
     "signals": [
       "registration_area"
     ],
-    "count": 162,
-    "last_seen": "2026-12-09 18:35 UTC",
+    "count": 163,
+    "last_seen": "2026-12-10 20:26 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -1376,8 +1376,8 @@
     "signals": [
       "browser_rendered"
     ],
-    "count": 158,
-    "last_seen": "2026-12-09 18:34 UTC",
+    "count": 159,
+    "last_seen": "2026-12-10 20:24 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -1448,8 +1448,8 @@
     "signals": [
       "registration_area"
     ],
-    "count": 55,
-    "last_seen": "2026-12-09 18:35 UTC",
+    "count": 56,
+    "last_seen": "2026-12-10 20:25 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -1472,8 +1472,8 @@
     "signals": [
       "registration_area"
     ],
-    "count": 20,
-    "last_seen": "2026-12-09 18:33 UTC",
+    "count": 21,
+    "last_seen": "2026-12-10 20:23 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -1496,8 +1496,8 @@
     "signals": [
       "registration_area"
     ],
-    "count": 21,
-    "last_seen": "2026-12-09 18:33 UTC",
+    "count": 22,
+    "last_seen": "2026-12-10 20:23 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
