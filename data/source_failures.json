@@ -12,8 +12,8 @@
     "retry_strategy": "follow_final_url",
     "signals": [],
     "note": "",
-    "count": 165,
-    "last_seen": "2026-12-23 11:55 UTC",
+    "count": 166,
+    "last_seen": "2026-12-24 11:59 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -32,8 +32,8 @@
       "http_403"
     ],
     "note": "",
-    "count": 168,
-    "last_seen": "2026-12-22 12:15 UTC",
+    "count": 169,
+    "last_seen": "2026-12-24 11:59 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -73,8 +73,8 @@
       "dns"
     ],
     "note": "HTTPSConnectionPool(host='www.gglonline.net', port=443): Max retries exceeded with url: /tender (Caused by NameResolutionError(\"HTTPSConnection(host='www.gglonline.net', port=443): Failed to resolve 'www.gglonline.net' ([Errno -2] Name or service not known)\"))",
-    "count": 179,
-    "last_seen": "2026-12-23 11:55 UTC",
+    "count": 180,
+    "last_seen": "2026-12-24 12:00 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -94,8 +94,8 @@
       "http_404"
     ],
     "note": "",
-    "count": 178,
-    "last_seen": "2026-12-23 11:55 UTC",
+    "count": 179,
+    "last_seen": "2026-12-24 12:00 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -115,8 +115,8 @@
       "http_403"
     ],
     "note": "",
-    "count": 179,
-    "last_seen": "2026-12-23 11:55 UTC",
+    "count": 180,
+    "last_seen": "2026-12-24 12:00 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -136,8 +136,8 @@
       "http_404"
     ],
     "note": "",
-    "count": 162,
-    "last_seen": "2026-12-22 12:15 UTC",
+    "count": 163,
+    "last_seen": "2026-12-24 12:00 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -159,8 +159,8 @@
       "login_signal"
     ],
     "note": "",
-    "count": 169,
-    "last_seen": "2026-12-22 12:15 UTC",
+    "count": 170,
+    "last_seen": "2026-12-24 12:00 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -180,8 +180,8 @@
       "http_404"
     ],
     "note": "",
-    "count": 174,
-    "last_seen": "2026-12-23 11:56 UTC",
+    "count": 175,
+    "last_seen": "2026-12-24 12:00 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -201,8 +201,8 @@
       "http_404"
     ],
     "note": "",
-    "count": 169,
-    "last_seen": "2026-12-22 12:15 UTC",
+    "count": 170,
+    "last_seen": "2026-12-24 12:00 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -222,8 +222,8 @@
       "http_404"
     ],
     "note": "",
-    "count": 179,
-    "last_seen": "2026-12-23 11:56 UTC",
+    "count": 180,
+    "last_seen": "2026-12-24 12:00 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -243,8 +243,8 @@
       "http_404"
     ],
     "note": "",
-    "count": 178,
-    "last_seen": "2026-12-23 11:56 UTC",
+    "count": 179,
+    "last_seen": "2026-12-24 12:00 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -284,8 +284,8 @@
       "http_404"
     ],
     "note": "",
-    "count": 178,
-    "last_seen": "2026-12-23 11:56 UTC",
+    "count": 179,
+    "last_seen": "2026-12-24 12:00 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -324,8 +324,8 @@
       "dns"
     ],
     "note": "HTTPSConnectionPool(host='bengalgas.com', port=443): Max retries exceeded with url: /tenders (Caused by NameResolutionError(\"HTTPSConnection(host='bengalgas.com', port=443): Failed to resolve 'bengalgas.com' ([Errno -2] Name or service not known)\"))",
-    "count": 179,
-    "last_seen": "2026-12-23 11:56 UTC",
+    "count": 180,
+    "last_seen": "2026-12-24 12:00 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -344,8 +344,8 @@
       "dns"
     ],
     "note": "HTTPSConnectionPool(host='www.purbabharatigas.in', port=443): Max retries exceeded with url: /tenders (Caused by NameResolutionError(\"HTTPSConnection(host='www.purbabharatigas.in', port=443): Failed to resolve 'www.purbabharatigas.in' ([Errno -2] Name or service not known)\"))",
-    "count": 179,
-    "last_seen": "2026-12-23 11:56 UTC",
+    "count": 180,
+    "last_seen": "2026-12-24 12:00 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -404,8 +404,8 @@
       "dns"
     ],
     "note": "HTTPSConnectionPool(host='naveriyagas.com', port=443): Max retries exceeded with url: /tenders (Caused by NameResolutionError(\"HTTPSConnection(host='naveriyagas.com', port=443): Failed to resolve 'naveriyagas.com' ([Errno -2] Name or service not known)\"))",
-    "count": 179,
-    "last_seen": "2026-12-23 11:57 UTC",
+    "count": 180,
+    "last_seen": "2026-12-24 12:00 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -445,8 +445,8 @@
       "http_404"
     ],
     "note": "",
-    "count": 175,
-    "last_seen": "2026-12-23 11:58 UTC",
+    "count": 176,
+    "last_seen": "2026-12-24 12:01 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -485,8 +485,8 @@
       "http_404"
     ],
     "note": "",
-    "count": 179,
-    "last_seen": "2026-12-23 11:58 UTC",
+    "count": 180,
+    "last_seen": "2026-12-24 12:01 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -506,8 +506,8 @@
       "http_404"
     ],
     "note": "",
-    "count": 179,
-    "last_seen": "2026-12-23 11:58 UTC",
+    "count": 180,
+    "last_seen": "2026-12-24 12:01 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -526,8 +526,8 @@
       "dns"
     ],
     "note": "HTTPSConnectionPool(host='www.dineshengineers.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.dineshengineers.com', port=443): Failed to resolve 'www.dineshengineers.com' ([Errno -2] Name or service not known)\"))",
-    "count": 179,
-    "last_seen": "2026-12-23 11:58 UTC",
+    "count": 180,
+    "last_seen": "2026-12-24 12:01 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -546,8 +546,8 @@
       "dns"
     ],
     "note": "HTTPSConnectionPool(host='resonanceenergy.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='resonanceenergy.in', port=443): Failed to resolve 'resonanceenergy.in' ([Errno -2] Name or service not known)\"))",
-    "count": 179,
-    "last_seen": "2026-12-23 11:58 UTC",
+    "count": 180,
+    "last_seen": "2026-12-24 12:01 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -566,8 +566,8 @@
       "connection_refused"
     ],
     "note": "HTTPSConnectionPool(host='gem.gov.in', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='gem.gov.in', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-    "count": 179,
-    "last_seen": "2026-12-23 11:58 UTC",
+    "count": 180,
+    "last_seen": "2026-12-24 12:02 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -586,8 +586,8 @@
       "ssl"
     ],
     "note": "HTTPSConnectionPool(host='www.nprocure.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)')))",
-    "count": 179,
-    "last_seen": "2026-12-23 11:59 UTC",
+    "count": 180,
+    "last_seen": "2026-12-24 12:02 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -606,8 +606,8 @@
       "doc"
     ],
     "note": "",
-    "count": 161,
-    "last_seen": "2026-12-22 12:22 UTC",
+    "count": 162,
+    "last_seen": "2026-12-24 12:07 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -626,8 +626,8 @@
       "doc"
     ],
     "note": "",
-    "count": 161,
-    "last_seen": "2026-12-22 12:22 UTC",
+    "count": 162,
+    "last_seen": "2026-12-24 12:07 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -646,8 +646,8 @@
       "doc"
     ],
     "note": "",
-    "count": 161,
-    "last_seen": "2026-12-22 12:22 UTC",
+    "count": 162,
+    "last_seen": "2026-12-24 12:07 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -868,8 +868,8 @@
       "http_404"
     ],
     "note": "",
-    "count": 177,
-    "last_seen": "2026-12-23 11:55 UTC",
+    "count": 178,
+    "last_seen": "2026-12-24 11:59 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -886,8 +886,8 @@
     "retry_strategy": "follow_final_url",
     "signals": [],
     "note": "",
-    "count": 164,
-    "last_seen": "2026-12-23 11:55 UTC",
+    "count": 165,
+    "last_seen": "2026-12-24 11:59 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -927,8 +927,8 @@
       "xls"
     ],
     "note": "",
-    "count": 158,
-    "last_seen": "2026-12-22 12:20 UTC",
+    "count": 159,
+    "last_seen": "2026-12-24 12:05 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -947,8 +947,8 @@
       "xls"
     ],
     "note": "",
-    "count": 158,
-    "last_seen": "2026-12-22 12:21 UTC",
+    "count": 159,
+    "last_seen": "2026-12-24 12:06 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -967,8 +967,8 @@
       "xls"
     ],
     "note": "",
-    "count": 158,
-    "last_seen": "2026-12-22 12:25 UTC",
+    "count": 159,
+    "last_seen": "2026-12-24 12:10 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -987,8 +987,8 @@
       "xls"
     ],
     "note": "",
-    "count": 158,
-    "last_seen": "2026-12-22 12:25 UTC",
+    "count": 159,
+    "last_seen": "2026-12-24 12:10 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -1007,8 +1007,8 @@
       "http_403"
     ],
     "note": "",
-    "count": 167,
-    "last_seen": "2026-12-22 12:15 UTC",
+    "count": 168,
+    "last_seen": "2026-12-24 11:59 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -1027,8 +1027,8 @@
       "http_404"
     ],
     "note": "",
-    "count": 170,
-    "last_seen": "2026-12-23 11:56 UTC",
+    "count": 171,
+    "last_seen": "2026-12-24 12:00 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -1107,8 +1107,8 @@
       "ssl"
     ],
     "note": "HTTPSConnectionPool(host='www.godavarigas.in', port=443): Max retries exceeded with url: /tenders (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.godavarigas.in'. (_ssl.c:1018)\")))",
-    "count": 83,
-    "last_seen": "2026-12-23 11:56 UTC",
+    "count": 84,
+    "last_seen": "2026-12-24 12:00 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -1369,8 +1369,8 @@
       "http_404"
     ],
     "note": "",
-    "count": 141,
-    "last_seen": "2026-12-23 11:54 UTC",
+    "count": 142,
+    "last_seen": "2026-12-24 11:59 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -1390,8 +1390,8 @@
       "http_404"
     ],
     "note": "",
-    "count": 144,
-    "last_seen": "2026-12-23 11:54 UTC",
+    "count": 145,
+    "last_seen": "2026-12-24 11:59 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -1691,8 +1691,8 @@
       "http_403"
     ],
     "note": "",
-    "count": 40,
-    "last_seen": "2026-12-23 11:54 UTC",
+    "count": 41,
+    "last_seen": "2026-12-24 11:59 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -1910,9 +1910,9 @@
     "signals": [
       "timeout"
     ],
-    "note": "HTTPSConnectionPool(host='rsgl.rajasthan.gov.in', port=443): Max retries exceeded with url: /tenders (Caused by ConnectTimeoutError(<HTTPSConnection(host='rsgl.rajasthan.gov.in', port=443) at 0x7f3119e38210>, 'Connection to rsgl.rajasthan.gov.in timed out. (connect timeout=20)'))",
-    "count": 55,
-    "last_seen": "2026-12-23 11:57 UTC",
+    "note": "HTTPSConnectionPool(host='rsgl.rajasthan.gov.in', port=443): Max retries exceeded with url: /tenders (Caused by ConnectTimeoutError(<HTTPSConnection(host='rsgl.rajasthan.gov.in', port=443) at 0x7fb288809c10>, 'Connection to rsgl.rajasthan.gov.in timed out. (connect timeout=20)'))",
+    "count": 56,
+    "last_seen": "2026-12-24 12:00 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -1930,9 +1930,9 @@
     "signals": [
       "timeout"
     ],
-    "note": "HTTPSConnectionPool(host='rsgl.rajasthan.gov.in', port=443): Max retries exceeded with url: /tenders (Caused by ConnectTimeoutError(<HTTPSConnection(host='rsgl.rajasthan.gov.in', port=443) at 0x7f3119e0b810>, 'Connection to rsgl.rajasthan.gov.in timed out. (connect timeout=20)'))",
-    "count": 55,
-    "last_seen": "2026-12-23 11:58 UTC",
+    "note": "HTTPSConnectionPool(host='rsgl.rajasthan.gov.in', port=443): Max retries exceeded with url: /tenders (Caused by ConnectTimeoutError(<HTTPSConnection(host='rsgl.rajasthan.gov.in', port=443) at 0x7fb288bdf010>, 'Connection to rsgl.rajasthan.gov.in timed out. (connect timeout=20)'))",
+    "count": 56,
+    "last_seen": "2026-12-24 12:01 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -2174,8 +2174,8 @@
       "xls"
     ],
     "note": "",
-    "count": 20,
-    "last_seen": "2026-12-22 12:28 UTC",
+    "count": 21,
+    "last_seen": "2026-12-24 12:13 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   },
@@ -2736,6 +2736,26 @@
     "note": "HTTPSConnectionPool(host='gailgas.com', port=443): Read timed out. (read timeout=20)",
     "count": 1,
     "last_seen": "2026-12-22 12:14 UTC",
+    "scope": "market_intelligence_only",
+    "excluded_scope": "no_procurement_transaction_automation"
+  },
+  {
+    "timestamp": "2026-12-24 11:59 UTC",
+    "portal": "Torrent Gas",
+    "portal_id": "torrent_gas",
+    "url": "https://www.torrentgas.com/User/Info/Vendor",
+    "failure_type": "http_403",
+    "http_status": 403,
+    "content_type": "text/html",
+    "final_url": "https://www.torrentgas.com/User/Info/Vendor",
+    "action_required": "access_review_required",
+    "retry_strategy": "browser_fetch_or_credential_review",
+    "signals": [
+      "http_403"
+    ],
+    "note": "",
+    "count": 1,
+    "last_seen": "2026-12-24 11:59 UTC",
     "scope": "market_intelligence_only",
     "excluded_scope": "no_procurement_transaction_automation"
   }
